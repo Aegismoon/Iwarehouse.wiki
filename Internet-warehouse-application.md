@@ -1,5 +1,4 @@
-Welcome to the Iwarehouse wiki!
-Project author Dmitry Murat.   
+ 
 This project is meant for learning C++.
 
 Sorry!

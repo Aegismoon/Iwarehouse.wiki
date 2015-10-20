@@ -1,4 +1,7 @@
+Welcome to the Iwarehouse wiki
+
 This project is meant for learning C++.
+project author Dmitry Murat
 
 Sorry!
 Full wiki will be established step-by-step while software update.
